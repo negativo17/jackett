@@ -26,7 +26,7 @@
 %endif
 
 Name:           jackett
-Version:        0.24.3073
+Version:        0.25.242
 Release:        1%{?dist}
 Summary:        API Support for your favorite torrent trackers
 License:        GPLv3
@@ -125,6 +125,9 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
+* Tue Dec 22 2026 Simone Caronni <negativo17@gmail.com> - 0.25.242-1
+- Update to 0.25.242.
+
 * Mon Nov 16 2026 Simone Caronni <negativo17@gmail.com> - 0.24.3073-1
 - Update to 0.24.3073.
 
